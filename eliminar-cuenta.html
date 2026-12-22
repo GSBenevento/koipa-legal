@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminar cuenta y datos — Koipa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #0B4DBB;
+      --ink: #14213D;
+      --cloud: #F4F5F7;
+      --white: #FFFFFF;
+      --border: #DDE1E6;
+      --muted: #5C6672;
+    }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--cloud);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--blue);
+      color: var(--white);
+      padding: 28px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 24px; font-weight: 800; }
+    main {
+      max-width: 720px;
+      margin: 28px auto 60px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h2 { margin-top: 0; color: var(--blue); font-size: 20px; }
+    h3 { margin: 20px 0 8px; font-size: 16px; }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--blue);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 15px;
+    }
+    .back {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 14px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KOIPA — Eliminación de Cuenta y Datos</h1>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Cómo solicitar la eliminación de tu cuenta</h2>
+      <p>
+        Si deseás eliminar tu cuenta de la aplicación <strong>Koipa</strong> (<code>com.koipa.app</code>, desarrollada por Gabriel Benevento) y todos tus datos personales asociados, seguí estos pasos:
+      </p>
+      <ol>
+        <li>Enviá un correo a <strong>koipa.soporte@gmail.com</strong> con el asunto: <em>"Solicitud de eliminación de cuenta Koipa"</em>.</li>
+        <li>Indicá en el mensaje el <strong>número de WhatsApp</strong> con el que te registraste en la app (para verificar que sos el titular de la cuenta).</li>
+      </ol>
+
+      <a class="btn" href="mailto:koipa.soporte@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20Koipa&body=Hola%20equipo%20de%20Koipa%2C%0A%0ASolicito%20la%20eliminaci%C3%B3n%20definitiva%20de%20mi%20cuenta%20y%20datos%20personales.%0AN%C3%BAmero%20de%20WhatsApp%20registrado%3A%20">
+        Enviar solicitud por correo
+      </a>
+
+      <h3>Qué datos se eliminan</h3>
+      <ul>
+        <li>Tu cuenta de acceso, nombre, número de teléfono y foto de perfil.</li>
+        <li>Tu perfil profesional, categorías, ciudades de cobertura y fotos de portafolio.</li>
+        <li>Tokens de notificaciones push (FCM) y solicitudes activas pendientes.</li>
+      </ul>
+
+      <h3>Plazo y datos que pueden conservarse</h3>
+      <p>
+        Procesamos todas las solicitudes en un plazo máximo de <strong>7 días hábiles</strong>. Por integridad del sistema y prevención de fraudes, las reseñas históricas vinculadas a trabajos ya finalizados pueden conservarse de forma anonimizada (sin tu nombre ni tu teléfono).
+      </p>
+
+      <a class="back" href="index.html">← Volver a Política de Privacidad y Términos</a>
+    </div>
+  </main>
+</body>
+</html>
